@@ -1,0 +1,12 @@
+{
+  "name": "vulnerable-fakebook",
+  "version": "1.0.0",
+  "description": "Vulnerable server that crashes on HTTP flood",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0"
+  }
+}
